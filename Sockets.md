@@ -21,6 +21,8 @@ Embora isto seja parcialmente verdade com sockets, APIs de socket,
 comumente, abstraem a necessidade de implementação manual de
 protocolos, felizmente Python é uma delas.
 
+[Exemplo básico](https://wiki.python.org.br/SocketBasico)
+
 <!-- links -->
 
 [telefone-de-lata]: http://4.bp.blogspot.com/-DgUpGaEku-w/UFOMT8BDi0I/AAAAAAAAAW4/Wl3mXVIFbRM/s1600/IMAGEM+-+telefone-de-lata.jpeg
